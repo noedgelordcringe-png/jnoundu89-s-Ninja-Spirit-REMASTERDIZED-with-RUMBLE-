@@ -1,155 +1,172 @@
-# Irem Arcade Collection Recompiled
+# 🥷 Ninja Spirit REMASTERDIZED
 
-Native Windows, Linux and Steam Deck versions of four Irem arcade games from 1988 and 1989, in one program:
+### Arcade Recompiled — v1.0.1-Rumble.1
 
-- **Image Fight** (1988)
-- **Ninja Spirit** (1988)
-- **Battle Chopper** (1988)
-- **Legend of Hero Tonma** (1989)
+Experience the legendary 1988 Irem arcade classic with native PC gameplay and custom controller vibration, bringing a new level of physical feedback to its intense ninja combat.
 
-All four run on the same arcade board, the Irem M72 with its i8751 microcontroller. Each game's original arcade program is translated to C ahead of time, then compiled. It isn't an emulator running a ROM's code, and it isn't a remake: the game logic is the arcade board's own, slowdown included.
+Based on Irem Arcade Collection Recompiled, this unofficial modification focuses exclusively on enhancing Ninja Spirit with gameplay-specific rumble effects.
 
-**You need your own ROMs.** This project contains no game files. It's an unofficial fan project, not affiliated with or endorsed by Irem.
+---
 
-![The game selection screen: four arcade cabinets](docs/screenshots/1-cabinets.png)
+## 🎮 Custom Rumble Features
 
-| Image Fight | Ninja Spirit |
-|---|---|
-| ![Stage 1 of Image Fight](docs/screenshots/2-image-fight.png) | ![Stage 1 of Ninja Spirit](docs/screenshots/3-ninja-spirit.png) |
+### ⚔️ Katana
+- Regular sword swing vibration
+- Powered-up sword swing vibration
+- Enemy defeat feedback
 
-| Battle Chopper | Legend of Hero Tonma |
-|---|---|
-| ![Stage 1 of Battle Chopper](docs/screenshots/4-battle-chopper.png) | ![Stage 1 of Legend of Hero Tonma](docs/screenshots/5-legend-of-hero-tonma.png) |
+### 🌟 Shuriken
+- Regular shuriken throwing vibration
+- Enhanced powered-up shuriken vibration
+- Enemy defeat feedback
 
-## Download and play
+### 💣 Bombs
+- Regular and powered-up bomb throwing vibration
+- Powerful explosion feedback
+- Enemy defeat vibration
 
-1. Download the latest version from [Releases](../../releases/latest).
-2. Start the game (see your system below).
-3. If it doesn't find your ROMs by itself, a screen shows which games are ready. Drag your ROM ZIP files onto it, then choose **Play**.
-4. Pick a game from the row of arcade cabinets: left and right to move, A or Enter to play. A dark cabinet is a game without ROMs: choose it to add them.
+### ⛓️ Kusarigama
+- Regular and powered-up chain weapon vibration
+- Distinct swinging feedback
+- Enemy defeat vibration
 
-The demos shown on the cabinets are prepared from your ROMs the first time. It takes less than a minute.
+### 💥 Combat & Boss Battles
+- Immediate player death vibration
+- Enemy defeat feedback across all four weapons
+- Boss damage vibration
+- Extended eight-second boss destruction vibration
+- Boss explosion priority to prevent smaller rumble effects from interrupting major explosions
+- Individually tuned vibration strengths and durations
 
-| System | File | How to start |
+---
+
+## 🖥️ Native PC Features
+
+Retained from the original recompilation project:
+
+- Native Windows x64 gameplay
+- Direct3D 11 compatibility
+- Original arcade gameplay and mechanics
+- Original arcade graphics and sound
+- Fullscreen and windowed modes
+- Remappable keyboard and controller controls
+- Save states with nine available slots
+- Quick save and quick load
+- Rewind and fast-forward
+- Stage selection
+- Infinite lives training mode
+- Invulnerability option
+- Adjustable arcade difficulty
+- Autofire support
+- Screen filters
+- Achievements and statistics
+- Jukebox
+- Persistent high scores
+- English and French menus
+- Original arcade refresh rate of approximately 55 FPS
+
+---
+
+## 🎮 Default Controls
+
+| Action | Xbox Controller | Keyboard |
 |---|---|---|
-| Windows 10 or 11, 64-bit | `…-windows-x64.zip` | Unzip it, then run `irem-collection.exe`. If Windows says it protected your PC, choose **More info**, then **Run anyway**: the program isn't signed. |
-| Linux, 64-bit | `…-linux-x64.tar.gz` | Extract it, then run `./irem-collection`. It needs SDL2 (`libsdl2-2.0-0` on Debian and Ubuntu, `SDL2` on Fedora, `sdl2` on Arch) and glibc 2.35 or newer. |
-| Steam Deck | `…-linux-x64.tar.gz` | In Desktop Mode, extract it and add `irem-collection` to Steam as a non-Steam game. Copy your ROMs to `Downloads`, then play in Game Mode. |
+| Movement | D-pad / Left Stick | Arrows / WASD |
+| Attack | A | X / J |
+| Jump | B | C / K |
+| Switch Weapon | X | V / L |
+| Autofire | RB | B / M |
+| Insert Coin | Back | 5 |
+| Start / Pause | Start | Enter |
+| Menu | LB + RB | Esc / Tab |
+| Rewind | LT | Backspace |
+| Fast-forward | Right Stick Right | Space |
+| Quick Save | Back + RB | F2 |
+| Quick Load | Back + LB | F3 |
+| Fullscreen | — | F11 |
 
-There's no macOS version.
+Controls can be customized through the in-game options menu.
 
-## ROMs
+---
 
-One game is enough to start playing. You need these MAME sets:
+## 📋 Tested Hardware
 
-| File | Game | Won't work |
-|---|---|---|
-| `imgfight.zip` | Image Fight (World) | The Japan versions on their own |
-| `nspirit.zip` | Ninja Spirit (World) | The Japan version on its own |
-| `bchopper.zip` | Battle Chopper (World) | Mr. HELI no Daibouken (Japan) on its own |
-| `loht.zip` | Legend of Hero Tonma (World) | The Japan version and the bootlegs on their own |
+- Windows 10 x64
+- Intel HD Graphics 630
+- PlayStation 3 DualShock 3 controller operating in Xbox-compatible mode
+- SDL2 Compatibility / SDL3 controller runtime
 
-ROMs are recognized by their contents, so file names don't matter, and merged sets work. [ROMS.md](ROMS.md) lists every file with its CRC32.
+Other compatible controllers may work but have not been individually tested.
 
-The game looks for them:
+---
 
-- next to the program, and in a `roms` folder next to it;
-- in your Downloads folder;
-- on Linux, in the arcade folders of EmuDeck and RetroDECK.
+## 📦 Source Patch Installation
 
-## Controls
+This release provides the custom rumble modifications as a source patch.
 
-Keys are read by position, so they work on any keyboard layout. The four games share the same buttons, named by position. Everything can be changed in **Options › Controls**.
+**Base version:** Irem Arcade Collection Recompiled 1.0.1
 
-| | Keyboard | Gamepad (Xbox names) |
-|---|---|---|
-| Move | Arrows or WASD | D-pad or left stick |
-| Button 1 | X or J | A |
-| Button 2 | C or K | B |
-| Button 3 | V or L | X |
-| Auto-fire | B or M | RB |
-| Insert coin | 5 | Back |
-| Start, pause | 1 or Enter, P | Start |
-| Menu | Esc or Tab | LB + RB |
-| Rewind (hold) | Backspace | LT |
-| Fast-forward (hold) | Space | Right stick, right |
-| Quick save, quick load | F2, F3 | Back + RB, Back + LB |
-| Screenshot | F9 | |
-| Full screen | F11 | |
+**Base commit:** `8ad259f40754ba4a24976165baa8d120c2e93e4a`
 
-| Game | Button 1 | Button 2 | Button 3 |
-|---|---|---|---|
-| Image Fight | Fire | Pod (launch, recall) | |
-| Ninja Spirit | Attack | Jump (hold to jump higher) | Next weapon |
-| Battle Chopper | Fire | Missile (fires upward) | |
-| Legend of Hero Tonma | Attack | Jump (hold to jump higher) | |
+1. Clone the original repository with its submodules.
+2. Check out the specified base commit.
+3. Extract the REMASTERDIZED source patch package.
+4. Apply `rumble-source.patch` from the original repository root using `git apply --ignore-space-change`.
+5. Copy the supplied UCRT64 build script into `irem-m72/port/`.
+6. Copy `rebuild-fast.sh` into the repository root.
+7. Generate the game code using your own compatible Ninja Spirit ROM set.
+8. Follow the original project's build documentation.
 
-To start a game, insert a coin, then press Start. Player 2 uses the numeric keypad or a second gamepad. In Legend of Hero Tonma, two players play together.
+The patch has passed forward and reverse application checks. A complete rebuild from the packaged source patch has not yet been independently tested.
 
-Image Fight's arcade screen is vertical, and so is the game: it's shown upright, with bars on the sides. **Options › Video** changes the rotation.
+---
 
-## Features
+## 🕹️ ROM Requirements
 
-In all four games:
+A compatible **Ninja Spirit (World)** arcade ROM set is required.
 
-- Saves: 9 slots, a quick save, and a game kept when you quit
-- Rewind, a return to a marked point, speed from 25% to 400%
-- The arcade board's own high score table, kept between sessions
-- The arcade board's settings: lives, difficulty, continues…
-- Two players, remappable controls, screen filters, English and French menus
-- Refresh rate chosen by the game: the board runs at 55 frames per second, and the game asks your screen for it when it can
+Expected ROM archive: `nspirit.zip`
 
-The extras are not the same in every game yet:
+Refer to `ROMS.md` for the required ROM files and CRC32 checksums.
 
-| | Image Fight | Ninja Spirit | Battle Chopper | Legend of Hero Tonma |
-|---|:---:|:---:|:---:|:---:|
-| Training (start at any stage, infinite lives) | ✓ | ✓ | | |
-| Achievements and statistics | ✓ | ✓ | | |
-| Jukebox | ✓ | ✓ | | |
-| Arcade mode with set credits, second loop | ✓ | | | |
-| Instant speed-up (F4, Back + Y) | ✓ | | | |
-| No slowdowns | | ✓ | ✓ | ✓ |
+No ROM files or ROM-derived generated game code are included in the source patch release.
 
-A game changed by training, rewinding, a loaded save or an instant power-up keeps its scores apart.
+---
 
-## Troubleshooting
+## 🏆 Credits
 
-| Problem | What to do |
-|---|---|
-| A ZIP is refused | The screen names the first file that is missing or different. It's usually another version of the game. Compare it with [ROMS.md](ROMS.md). |
-| The game doesn't start on Linux | Run it from a terminal to see the message. The usual cause is that SDL2 isn't installed. |
-| One frame in 11 is shown twice | The board runs at 55 frames per second. A screen that only does 60 Hz can't show that evenly. |
-| I want to start over with default settings | Delete `%APPDATA%\ArcRecomp-irem-collection` on Windows, or `~/.config/arcrecomp-irem-collection` on Linux. Your saves are kept elsewhere. |
+**Original Game:** Irem — 1988
 
-Found a bug? [Open an issue](../../issues) with the game, your system, what happened, and the text shown in the terminal if there is any. Please don't attach ROMs.
+**Original Recompilation Project:** ArcRecomp
 
-## How accurate is it?
+https://github.com/jnoundu89/irem-arcade-collection-recomp
 
-Each game is compared with MAME 0.289 on recorded play sessions, frame by frame: memory, picture and sound. They include a full playthrough of each of the four games. All of them match, except for one sound sample in Battle Chopper, 1652 instead of 1649, two samples after a write to the board's sound DAC.
+**REMASTERDIZED Enhancements:**
+- Custom controller rumble implementation
+- Gameplay event detection
+- Weapon-specific vibration tuning
+- Boss explosion vibration priority
+- Windows UCRT64 build adaptation
+- Controller feedback testing
 
-The microcontroller and the Z80 sound processor run on our own interpreters, checked against MAME's instruction by instruction. If a game ever reaches main-processor code that wasn't translated, a small built-in interpreter runs it, checked the same way.
+Special thanks to the original recompilation developers and the open-source community for making projects like this possible.
 
-## Building it yourself
+---
 
-See [BUILDING.md](BUILDING.md). You need your own ROMs for that too: the C code of the games is made from them and is never part of this repository.
+## ⚖️ License & Disclaimer
 
-## How AI was used
+The original repository code is licensed under the BSD 3-Clause License.
 
-Most of the code and documentation was written with AI (Claude, by Anthropic), under the maintainer's direction. The comparison with MAME described above is what the results are judged by.
+Ninja Spirit and its original game code, graphics, music, characters and trademarks belong to their respective rights holders.
 
-Comments and names in the source code are in French.
+This is an unofficial fan modification and is not affiliated with or endorsed by Irem or ArcRecomp.
 
-## Credits
+Users must provide their own compatible ROM files.
 
-- [arcade-decomp](https://github.com/cheviman/arcade-decomp) by Sebastian Toyos, which the translator is built on
-- [MAME](https://www.mamedev.org/), the reference for every comparison, and the source of parts of the translator
-- [PixelLab](https://www.pixellab.ai/), which the arcade cabinets of the game selection screen were generated with
-- [SDL](https://www.libsdl.org/), and the [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/) font by the Braille Institute
+Please support the original developers and official game releases.
 
-Legend of Hero Tonma also has its own recompiled port, [LOHT-Recomp](https://github.com/Syncr0ndi/LOHT-Recomp) by Syncr0ndi. This collection is a separate work.
+---
 
-[NOTICES.md](NOTICES.md) has the details and licenses. Our [R-Type Collection Recompiled](https://github.com/jnoundu89/rtype-collection-recomp) is made the same way.
+### 🥷 Classic Ninja Action. Native PC Gameplay. Enhanced Controller Feedback.
 
-## License and legal
-
-The code of this repository is under the [BSD 3-Clause License](LICENSE). That license doesn't cover the games: Image Fight, Ninja Spirit, Battle Chopper and Legend of Hero Tonma, their programs, graphics, music and names are the property of Irem. Please support the official releases.
+**NINJA SPIRIT — REMASTERDIZED.**
